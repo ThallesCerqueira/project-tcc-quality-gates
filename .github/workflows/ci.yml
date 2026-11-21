@@ -169,12 +169,3 @@ jobs:
           tags: produtos-backend:latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
-
-      - name: Build da imagem do frontend
-        uses: docker/build-push-action@v6
-        with:
-          context: ./frontend
-          push: false
-          tags: produtos-frontend:latest
-          cache-from: type=gha
-          cache-to: type=gha,mode=max
