@@ -33,7 +33,7 @@ fi
 echo ""
 echo "Critério 1 - 100% dos testes críticos"
 
-if [ "$critical_passed" -eq "$critical_total" ]; then
+if [ "$critical_total" -gt 0 ] && [ "$critical_passed" -eq "$critical_total" ]; then
     echo "Atendido"
 else
     echo "Não atendido"
